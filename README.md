@@ -1,6 +1,6 @@
 # Hi, I'm Nisith 👋
 
-**Full-Stack Developer | CS & Engineering Undergraduate @ UoM**
+**CS & Engineering Undergraduate @ UoM**
 
 I am a software engineer focused on building scalable, database driven applications. I learn just in time, tackling real world problems by understanding the "why" rather than just memorizing the "how" from high level web architecture down to hardware and first principles.
 
@@ -9,8 +9,8 @@ I am a software engineer focused on building scalable, database driven applicati
 *   Building custom software solutions and exploring applied computer vision and machine learning.
 
 ### 💻 Tech Stack
-*   **Languages:** Java, C++, C, JavaScript, SQL, Assembly, VHDL, Python
-*   **Frameworks & Tools:** Next.js, Spring Boot, React, Supabase (PostgreSQL), Redis, Vercel
+*   **Languages:**  C, C++, Java, JavaScript, RISC-V Assembly, SQL, Python, VHDL
+*   **Frameworks & Tools:** Next.js, Supabase, Redis, GitHub, Inngest, Resend, Spring Boot, MySQL, Vercel, Vivado, Ripes (RISC-V simulator)
 
 ### 📈 How I Work
 I believe in running on evidence. I prefer shipping working systems and normalizing databases over talking about unproven concepts. Always open to connecting with people building ambitious, industry changing technology.
